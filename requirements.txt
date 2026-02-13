@@ -1,0 +1,20 @@
+# Minimal deps for translation_model_test.ipynb
+# Python 3.8+
+
+torch>=2.0.0
+transformers>=4.30.0
+sentencepiece>=0.1.99
+accelerate>=0.20.0
+
+# Validation metrics
+sacrebleu>=2.3.0
+bert-score>=0.3.13
+
+# Pipeline and CLI
+pyyaml>=6.0
+click>=8.1.0
+
+# Optional: pandas for later; jupyter for notebook
+# pandas>=2.0.0
+# jupyter>=1.0.0
+# ipykernel>=6.0.0

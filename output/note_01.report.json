@@ -1,0 +1,8 @@
+{
+  "chrf": 73.33287387143687,
+  "flags": [
+    "NEGATION_DRIFT",
+    "NUMBER_DRIFT"
+  ],
+  "file": "note_01.txt"
+}

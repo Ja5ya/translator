@@ -1,0 +1,21 @@
+# Pipeline config: easy to change model and limits
+# Model key must match a key in translator.models.MODEL_REGISTRY (e.g. nllb, seamless when added)
+
+model: nllb
+# 1.3B gives higher chrF (better round-trip) than 600M; 600M is faster
+model_id: "facebook/nllb-200-distilled-1.3B"
+
+# NLLB language codes (ron_Latn = Romanian, eng_Latn = English)
+src_lang: "ron_Latn"
+tgt_lang: "eng_Latn"
+
+max_length: 512
+batch_size: 8
+
+# Chunking for long texts (sentence/paragraph with overlap)
+chunk_size: 400          # max chars per chunk
+chunk_overlap: 50       # overlap between chunks
+
+# Optional: path overrides (CLI args take precedence)
+# input_dir: "input"
+# output_dir: "output"
